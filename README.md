@@ -21,3 +21,7 @@
 
 ![image alt](https://github.com/nikitapatil0414-web/Art-portfolio/blob/145557a3b70796a1dbbb0e8cb97b2743a9371f9e/chhatrapati.jpeg)
 
+
+![image alt](https://github.com/nikitapatil0414-web/Art-portfolio/blob/7f0526883903fa1742ada3502988f5b1b2eb099f/texture%20art%20floral.jpeg)
+
+
