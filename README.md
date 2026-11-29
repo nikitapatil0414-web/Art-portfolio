@@ -16,5 +16,7 @@
 
 ![image alt](https://github.com/nikitapatil0414-web/Art-portfolio/blob/f3086549b310de458cbfd08421032399636128c4/swan%20.webp)
 
+![image alt](https://github.com/nikitapatil0414-web/Art-portfolio/blob/a48ef36264bf19ffe459cf22a30b016feaed8f69/pink%20floral%20sky.jpeg)
+
 
 
