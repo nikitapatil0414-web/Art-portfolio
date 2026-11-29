@@ -11,4 +11,7 @@
 ![image alt](https://github.com/nikitapatil0414-web/Art-portfolio/blob/66382f2ad5a46a409dc318c9a45f94813bbe3e94/bornfire%20winter.jpeg)
 
 
+![image alt](https://github.com/nikitapatil0414-web/Art-portfolio/blob/2eebf7ba6ff2ce8235633396a2362876513bcc94/snowfall%20painting_1~2.jpg.jpeg)
+
+
 
