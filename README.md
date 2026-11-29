@@ -14,4 +14,7 @@
 ![image alt](https://github.com/nikitapatil0414-web/Art-portfolio/blob/2eebf7ba6ff2ce8235633396a2362876513bcc94/snowfall%20painting_1~2.jpg.jpeg)
 
 
+![image alt](https://github.com/nikitapatil0414-web/Art-portfolio/blob/f3086549b310de458cbfd08421032399636128c4/swan%20.webp)
+
+
 
